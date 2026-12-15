@@ -2,7 +2,7 @@
 
 A Streamlit app that summarises historical daily weather data and writes simple day-wise farm advisories (irrigation, spraying, outdoor work), with translation into regional languages. Built for T.I.M.E. Generative AI Mini-Project AI-49.
 
-**Live app:** http://localhost:8504/
+**Live app:**https://weather-farm-advisory-uc6qtfmm6ujm6igytumbze.streamlit.app/
 
 > The app uses **historical data only**. It is not an official forecast and never predicts future weather.
 
