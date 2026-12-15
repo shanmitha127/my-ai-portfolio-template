@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+.streamlit/secrets.toml
+git add .gitignore
+git commit -m "Ignore .env.txt"
