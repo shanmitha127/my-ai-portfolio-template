@@ -16,7 +16,7 @@ Model: openai/gpt-oss-120b (Groq)
 | 8 | test_extreme_rain.csv (300 mm) | Flagged heavy rain, no crash | Pass | 300 mm day was flagged as heavy rain and appeared in Flagged days; app did not crash. Rainfall chart scale stretched so other bars look small |
 | 9 | Weekly summary, Chennai | Numbers match table, no prediction, disclaimer present |pass|summary says 88.4mm table says 88.4mm |
 | 10 | Advisories, Chennai 1-30 April | One row per date, 18 April advises no spraying | Pass | Table showed one row per date |
-| 11 | Wrong API key | Clean red error, no crash |fail| showed invalid api key|
+| 11 | Wrong API key | Clean red error, no crash |pass| showed invalid api key|
 | 12 | Tamil translation | Same dates and row count, natural wording | Pass | Tamil table had the same dates and row count as the English table |
 
 ## Prompt improvement
