@@ -1,0 +1,20 @@
+From: billing@example.com
+To: fathima.noor@example.com
+Subject: Invoice INV-2026-0046
+
+Dear Fathima,
+
+Please find your invoice details below.
+
+Customer ID: CUST-10238
+Customer Name: Fathima Noor
+Email: fathima.noor@example.com
+Phone: +91 90000 00004
+Address: 18, Beach Road, Kochi 682001
+Invoice Number: INV-2026-0046
+Invoice Date: 14-12-2026
+Due Date: 29-12-2026
+Total Amount: Rs. 6,180.00
+
+Thank you,
+Billing Team

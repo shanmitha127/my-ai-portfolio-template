@@ -1,0 +1,20 @@
+From: billing@example.com
+To: arun.kumar@example.com
+Subject: Invoice INV-2026-0043
+
+Dear Arun,
+
+Please find your invoice details below.
+
+Customer ID: CUST-10235
+Customer Name: Arun Kumar
+Email: arun.kumar@example.com
+Phone: +91 90000 00001
+Address: 45, Lake View Road, Coimbatore 641001
+Invoice Number: INV-2026-0043
+Invoice Date: 11-12-2026
+Due Date: 26-12-2026
+Total Amount: Rs. 12,750.00
+
+Thank you,
+Billing Team

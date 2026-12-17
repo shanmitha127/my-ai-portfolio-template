@@ -1,0 +1,20 @@
+From: billing@example.com
+To: meena.iyer@example.com
+Subject: Invoice INV-2026-0044
+
+Dear Meena,
+
+Please find your invoice details below.
+
+Customer ID: CUST-10236
+Customer Name: Meena Iyer
+Email: meena.iyer@example.com
+Phone: +91 90000 00002
+Address: 7, Temple Street, Madurai 625001
+Invoice Number: INV-2026-0044
+Invoice Date: 12-12-2026
+Due Date: 27-12-2026
+Total Amount: Rs. 899.00
+
+Thank you,
+Billing Team
